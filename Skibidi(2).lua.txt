@@ -1,0 +1,122 @@
+local ScreenGui = Instance.new("ScreenGui")
+local ImageButton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+
+ScreenGui.Parent = game.CoreGui
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+ImageButton.Parent = ScreenGui
+ImageButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ImageButton.BorderSizePixel = 0
+ImageButton.Position = UDim2.new(0.10615778, 0, 0.16217947, 0)
+ImageButton.Size = UDim2.new(0, 40, 0, 40)
+ImageButton.Draggable = true
+ImageButton.Image = "http://www.roblox.com/asset/?id=9676276958"
+
+UICorner.CornerRadius = UDim.new(1, 10) 
+UICorner.Parent = ImageButton
+
+ImageButton.MouseButton1Down:Connect(function()
+    game:GetService("VirtualInputManager"):SendKeyEvent(true, Enum.KeyCode.End, false, game)
+end)
+
+local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+repeat wait() until game:IsLoaded()
+local Window = Fluent:CreateWindow({
+    Title = "WINHUB{PRIMIUM}",
+    SubTitle = "Blox Fruit-by bảo",
+    TabWidth = 157,
+    Size = UDim2.fromOffset(450, 300),
+    Acrylic = true,
+    Theme = "Amethyst",
+    MinimizeKey = Enum.KeyCode.End
+})
+local Tabs = {
+        Main0=Window:AddTab({ Title="Thông Tin" }),
+        Main1=Window:AddTab({ Title="script main" }),
+       Main2=Window:AddTab({ Title="members" }),
+}
+    Tabs.Main0:AddButton({
+    Title = "by bảo",
+    Description = "EZ_KID Community",
+    Callback = function()
+        setclipboard("https://discord.gg/huybaonehubcommunity")
+    end
+})
+
+    Tabs.Main0:AddButton({
+    Title = "bách skidiziz",
+    Description = "bách béo",
+    Callback = function()
+        setclipboard("bách béo lắm")
+    end
+})
+
+    Tabs.Main0:AddButton({
+    Title = "bảo depzai",
+    Description = "owner",
+    Callback = function()
+        setclipboard("nothings =)))")
+    end
+})
+    
+    Tabs.Main1:AddButton({
+    Title="Redz Hub",
+    Description="[beta version]",
+    Callback=function()
+local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+getgenv().BETA_VERSION = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tlredz/Scripts/refs/heads/main/main.luau"))(Settings)
+  end
+})
+
+Tabs.Main1:AddButton({
+    Title="Banana Cat Hub",
+    Description="real",
+    Callback=function()
+	  repeat wait() until game:IsLoaded() and game.Players.LocalPlayer 
+getgenv().Key = "db1770e648d65096662f5f72" 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaHub.lua"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="hopping mid,rip_dra",
+    Description="89%",
+    Callback=function()
+    repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Team = "Marines"
+getgenv().Weapon = "Melee"
+getgenv().LockRace = nil
+getgenv().GetGhoulRace = false
+getgenv().ReduceCPU = false 
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/15ae90159d9c55486172d113b8e94e22.lua"))()
+Tabs.Main1:AddButton({
+    end
+})
+  Tabs.Main2:AddButton({
+    Title="thanks bách",
+    Description="",
+    Callback=function()
+    end
+})
+   Tabs.Main2:AddButton({
+    Title="thanks khoa",
+    Description="",
+    Callback=function()
+    end
+})
+    Tabs.Main2:AddButton({
+    Title="thanks phuc",
+    Description="",
+    Callback=function()
+    end
+})
+    Tabs.Main2:AddButton({
+    Title="by bảo",
+    Description="bảo depzai",
+    Callback=function()
+    end
